@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.exe
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.deps.json
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.runtimeconfig.json
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.dll
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\bin\Debug\netcoreapp3.1\20251203_Strings and Arrays.pdb
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\obj\Debug\netcoreapp3.1\20251203_Strings and Arrays.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\obj\Debug\netcoreapp3.1\20251203_Strings and Arrays.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\obj\Debug\netcoreapp3.1\20251203_Strings and Arrays.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\obj\Debug\netcoreapp3.1\20251203_Strings and Arrays.dll
+C:\Users\Administrator\Desktop\20251203_Strings and Arrays\20251203_Strings and Arrays\obj\Debug\netcoreapp3.1\20251203_Strings and Arrays.pdb
